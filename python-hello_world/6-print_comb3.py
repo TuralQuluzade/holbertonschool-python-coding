@@ -1,6 +1,6 @@
 #!/usr/bin/python3
 result = "01"
-for i in range (2,100):
+for i in range (2,99):
     if i < 10:
         result += ", 0{}".format(i)
         continue
